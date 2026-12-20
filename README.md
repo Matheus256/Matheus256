@@ -3,8 +3,8 @@
 Sou Mestre em Matemática e graduando em Engenharia de Computação.
 
 <p align="justify">
-Gosto muito de Matemática e através da Engenharia da Computação estou tendo a oportunidade de voltar a programar depois de alguns anos. 
-Me sinto otimista em juntar essas duas areas de conhecimento que fazem parte da minha vida, além de poder atuar profissionalmente na intersecção entre elas.
+Gosto muito de Matemática e através da Engenharia da Computação estou tendo a oportunidade de voltar a programar depois de alguns anos, desde a minha formação de Técnico em Informática. 
+Me sinto feliz em juntar essas duas areas de conhecimento que fazem parte da minha vida, além de poder atuar profissionalmente na intersecção entre elas.
 
 </p>
 
