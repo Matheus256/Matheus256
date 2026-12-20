@@ -9,9 +9,9 @@ Me sinto otimista em juntar essas duas areas de conhecimento que fazem parte da 
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Matheus256&theme=github_dark" height="190" hspace="5" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Matheus256&theme=github_dark" height="190" hspace="5" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Matheus256&theme=github_dark" height="190" hspace="5" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Matheus256&theme=github_dark" height="170" hspace="5" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Matheus256&theme=github_dark" height="170" hspace="5" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Matheus256&theme=github_dark" height="170" hspace="5" />
 </p>
 
 
